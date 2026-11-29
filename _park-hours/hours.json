@@ -1,93 +1,6 @@
 {
- "checked": "2026-11-26",
+ "checked": "2026-11-29",
  "days": {
-  "2026-11-26": {
-   "parks": {
-    "mk": {
-     "hours": "8a–11p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "ep": {
-     "hours": "9a–9p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "hs": {
-     "hours": "9a–9p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "ak": {
-     "hours": "8a–6p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    }
-   },
-   "festivals": []
-  },
-  "2026-11-27": {
-   "parks": {
-    "mk": {
-     "hours": "9a–6p",
-     "eeh": null,
-     "ticketed": "7p–12a",
-     "event": "Mickey's Very Merry Christmas Party"
-    },
-    "ep": {
-     "hours": "9a–9p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "hs": {
-     "hours": "9a–9p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "ak": {
-     "hours": "8a–6p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    }
-   },
-   "festivals": []
-  },
-  "2026-11-28": {
-   "parks": {
-    "mk": {
-     "hours": "9a–11p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "ep": {
-     "hours": "9a–9p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "hs": {
-     "hours": "9a–7p",
-     "eeh": null,
-     "ticketed": "7:30p–12:30a",
-     "event": "Disney Jollywood Nights"
-    },
-    "ak": {
-     "hours": "8a–6p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    }
-   },
-   "festivals": []
-  },
   "2026-11-29": {
    "parks": {
     "mk": {
@@ -497,7 +410,7 @@
   "2026-12-13": {
    "parks": {
     "mk": {
-     "hours": "9a–6p",
+     "hours": "8a–6p",
      "eeh": null,
      "ticketed": "7p–12a",
      "event": "Mickey's Very Merry Christmas Party"
@@ -509,7 +422,7 @@
      "event": null
     },
     "hs": {
-     "hours": "9a–9p",
+     "hours": "8:30a–9p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -526,7 +439,7 @@
   "2026-12-14": {
    "parks": {
     "mk": {
-     "hours": "9a–10p",
+     "hours": "8a–11p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -538,7 +451,7 @@
      "event": null
     },
     "hs": {
-     "hours": "9a–7p",
+     "hours": "8:30a–7p",
      "eeh": null,
      "ticketed": "7:30p–12:30a",
      "event": "Disney Jollywood Nights"
@@ -584,7 +497,7 @@
   "2026-12-16": {
    "parks": {
     "mk": {
-     "hours": "9a–10p",
+     "hours": "8a–11p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -613,7 +526,7 @@
   "2026-12-17": {
    "parks": {
     "mk": {
-     "hours": "9a–6p",
+     "hours": "8a–6p",
      "eeh": null,
      "ticketed": "7p–12a",
      "event": "Mickey's Very Merry Christmas Party"
@@ -642,7 +555,7 @@
   "2026-12-18": {
    "parks": {
     "mk": {
-     "hours": "9a–6p",
+     "hours": "8a–6p",
      "eeh": null,
      "ticketed": "7p–12a",
      "event": "Mickey's Very Merry Christmas Party"
@@ -654,7 +567,7 @@
      "event": null
     },
     "hs": {
-     "hours": "9a–9p",
+     "hours": "8:30a–9p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -671,7 +584,7 @@
   "2026-12-19": {
    "parks": {
     "mk": {
-     "hours": "9a–10p",
+     "hours": "8a–11p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -683,7 +596,7 @@
      "event": null
     },
     "hs": {
-     "hours": "9a–7p",
+     "hours": "8:30a–7p",
      "eeh": null,
      "ticketed": "7:30p–12:30a",
      "event": "Disney Jollywood Nights"
@@ -1752,6 +1665,93 @@
     "ep": {
      "hours": "9a–9p",
      "eeh": "9p–11p",
+     "ticketed": null,
+     "event": null
+    },
+    "hs": {
+     "hours": "9a–9p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    },
+    "ak": {
+     "hours": "8a–6p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    }
+   },
+   "festivals": []
+  },
+  "2027-01-26": {
+   "parks": {
+    "mk": {
+     "hours": "9a–4:30p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    },
+    "ep": {
+     "hours": "9a–9p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    },
+    "hs": {
+     "hours": "9a–9p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    },
+    "ak": {
+     "hours": "8a–6p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    }
+   },
+   "festivals": []
+  },
+  "2027-01-27": {
+   "parks": {
+    "mk": {
+     "hours": "9a–9p",
+     "eeh": "9p–11p",
+     "ticketed": null,
+     "event": null
+    },
+    "ep": {
+     "hours": "9a–9p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    },
+    "hs": {
+     "hours": "9a–9p",
+     "eeh": null,
+     "ticketed": "9:30p–12:30a",
+     "event": "Disney After Hours at Disney's Hollywood Studios"
+    },
+    "ak": {
+     "hours": "8a–6p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    }
+   },
+   "festivals": []
+  },
+  "2027-01-28": {
+   "parks": {
+    "mk": {
+     "hours": "9a–9p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    },
+    "ep": {
+     "hours": "9a–9p",
+     "eeh": null,
      "ticketed": null,
      "event": null
     },
