@@ -1,35 +1,6 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "days": {
-  "2026-12-02": {
-   "parks": {
-    "mk": {
-     "hours": "8a–11p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "ep": {
-     "hours": "9a–9p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "hs": {
-     "hours": "9a–9p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "ak": {
-     "hours": "8a–6p",
-     "eeh": "6p–8p",
-     "ticketed": null,
-     "event": null
-    }
-   },
-   "festivals": []
-  },
   "2026-12-03": {
    "parks": {
     "mk": {
@@ -1752,6 +1723,35 @@
     "ep": {
      "hours": "9a–9p",
      "eeh": null,
+     "ticketed": null,
+     "event": null
+    },
+    "hs": {
+     "hours": "9a–9p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    },
+    "ak": {
+     "hours": "8a–6p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    }
+   },
+   "festivals": []
+  },
+  "2027-02-01": {
+   "parks": {
+    "mk": {
+     "hours": "9a–10p",
+     "eeh": null,
+     "ticketed": "10p–1a",
+     "event": "Disney After Hours at Magic Kingdom Park"
+    },
+    "ep": {
+     "hours": "9a–9p",
+     "eeh": "9p–11p",
      "ticketed": null,
      "event": null
     },
