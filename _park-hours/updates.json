@@ -726,5 +726,25 @@
     "9a–9p"
    ]
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "changed": [
+   [
+    "2026-12-22",
+    "ak",
+    "extras",
+    null,
+    "Special ticketed event"
+   ]
+  ],
+  "new_events": [
+   [
+    "Special ticketed event",
+    [
+     "2026-12-22"
+    ]
+   ]
+  ]
  }
 ]
