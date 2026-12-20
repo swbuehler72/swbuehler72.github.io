@@ -27,23 +27,24 @@ h1 { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 25pt;
 
 .dows, .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3pt; }
 .dows div { font-size: 7.5pt; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: 600; padding-left: 4pt; }
-.grid { grid-template-rows: repeat(5, 1fr); min-height: 0; }
+.grid { grid-template-rows: repeat(5, minmax(min-content, 1fr)); min-height: 0; }
 .na { font-size: 7.4pt; color: var(--muted); line-height: 1.25; margin-top: 2pt; }
 .page { break-after: page; }
 .page:last-child { break-after: auto; }
 .day { border: 0.75pt solid var(--line); border-radius: 4pt; padding: 3pt 4pt 4pt; display: flex; flex-direction: column; gap: 1.5pt; min-height: 0; overflow: hidden; }
+.day > * { flex-shrink: 0; }
 .day.hol { background: var(--wash); }
 .dh { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1pt; }
 .n { font-family: "Fraunces", Georgia, serif; font-size: 13pt; font-weight: 500; line-height: 1; }
 .hn { font-size: 6.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--eeh); }
-.r { display: grid; grid-template-columns: 17pt auto 1fr; align-items: center; font-size: 7.8pt; line-height: 1.22; font-variant-numeric: tabular-nums; }
+.r { display: grid; grid-template-columns: 17pt auto 1fr; align-items: center; font-size: calc(7.8pt * var(--k, 1)); line-height: 1.22; font-variant-numeric: tabular-nums; }
 .r b { font-size: 6.6pt; font-weight: 700; letter-spacing: .02em; }
 .r.mk b { color: var(--mk); } .r.ep b { color: var(--ep); } .r.hs b { color: var(--hs); } .r.ak b { color: var(--ak); }
-.x { margin-left: 17pt; font-size: 6.6pt; font-weight: 600; line-height: 1.2; padding: 0.5pt 3pt; border-radius: 2pt; }
+.x { margin-left: 17pt; font-size: calc(6.6pt * var(--k, 1)); font-weight: 600; line-height: 1.2; padding: 0.5pt 3pt; border-radius: 2pt; }
 .x.party { color: var(--party); background: var(--party-bg); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .x.eeh { color: var(--eeh); background: var(--eeh-bg); margin-left: 5pt; justify-self: start; white-space: nowrap; }
 
-footer { display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 0.25in; font-size: 7.2pt; line-height: 1.35; color: var(--muted);
+footer { display: grid; grid-template-columns: 1.2fr 1.55fr 0.85fr; gap: 0.25in; font-size: 7.2pt; line-height: 1.35; color: var(--muted);
   border-top: 0.75pt solid var(--line); padding-top: 5pt; }
 footer strong { color: var(--fg); }
 </style>
@@ -105,7 +106,15 @@ document.querySelectorAll(".grid").forEach(g => {
   }
   g.innerHTML = html;
 });
-document.documentElement.dataset.overflow = [...document.querySelectorAll(".day, .page")].filter(d => d.scrollHeight > d.clientHeight + 1).length;
+// The footer grows with the event list. If that squeezes the weeks, shrink the day text a little until they fit.
+const crowded = root => [root, ...root.querySelectorAll(".grid, .day")].filter(d => d.scrollHeight > d.clientHeight + 1).length;
+document.fonts.ready.then(() => {
+  const pages = [...document.querySelectorAll(".page")];
+  for (const page of pages) {
+    for (let k = 100; k >= 85 && crowded(page); k--) page.style.setProperty("--k", k / 100);
+  }
+  document.documentElement.dataset.overflow = pages.reduce((n, page) => n + crowded(page), 0);
+});
 </script>
 </body>
 </html>
