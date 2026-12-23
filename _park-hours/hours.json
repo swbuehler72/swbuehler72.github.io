@@ -1,35 +1,6 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "days": {
-  "2026-12-22": {
-   "parks": {
-    "mk": {
-     "hours": "8a–6p",
-     "eeh": null,
-     "ticketed": "7p–12a",
-     "event": "Mickey's Very Merry Christmas Party"
-    },
-    "ep": {
-     "hours": "9a–9p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "hs": {
-     "hours": "9a–9p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "ak": {
-     "hours": "8a–8p",
-     "eeh": null,
-     "ticketed": "8:30p–11:30p",
-     "event": "Special ticketed event"
-    }
-   },
-   "festivals": []
-  },
   "2026-12-23": {
    "parks": {
     "mk": {
@@ -1742,6 +1713,35 @@
    "festivals": []
   },
   "2027-02-20": {
+   "parks": {
+    "mk": {
+     "hours": "9a–9p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    },
+    "ep": {
+     "hours": "9a–9p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    },
+    "hs": {
+     "hours": "9a–9p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    },
+    "ak": {
+     "hours": "8a–6p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    }
+   },
+   "festivals": []
+  },
+  "2027-02-21": {
    "parks": {
     "mk": {
      "hours": "9a–9p",
