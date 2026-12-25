@@ -1,35 +1,6 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "days": {
-  "2026-12-24": {
-   "parks": {
-    "mk": {
-     "hours": "8a–11p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "ep": {
-     "hours": "9a–9p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "hs": {
-     "hours": "9a–9p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    },
-    "ak": {
-     "hours": "8a–8p",
-     "eeh": null,
-     "ticketed": null,
-     "event": null
-    }
-   },
-   "festivals": []
-  },
   "2026-12-25": {
    "parks": {
     "mk": {
@@ -457,7 +428,7 @@
      "event": null
     },
     "ak": {
-     "hours": "8a–7p",
+     "hours": "8a–8p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -497,7 +468,7 @@
   "2027-01-10": {
    "parks": {
     "mk": {
-     "hours": "9a–9p",
+     "hours": "9a–10p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -515,7 +486,7 @@
      "event": null
     },
     "ak": {
-     "hours": "8a–6p",
+     "hours": "8a–7p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -642,7 +613,7 @@
   "2027-01-15": {
    "parks": {
     "mk": {
-     "hours": "9a–9p",
+     "hours": "9a–11p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -660,7 +631,7 @@
      "event": null
     },
     "ak": {
-     "hours": "8a–6p",
+     "hours": "8a–8p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -671,7 +642,7 @@
   "2027-01-16": {
    "parks": {
     "mk": {
-     "hours": "9a–9p",
+     "hours": "9a–11p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -689,7 +660,7 @@
      "event": "Disney After Hours at Disney's Hollywood Studios"
     },
     "ak": {
-     "hours": "8a–6p",
+     "hours": "8a–8p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -863,7 +834,7 @@
      "event": null
     },
     "ak": {
-     "hours": "8a–6p",
+     "hours": "8a–8p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -892,7 +863,7 @@
      "event": null
     },
     "ak": {
-     "hours": "8a–6p",
+     "hours": "8a–8p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -1066,7 +1037,7 @@
      "event": null
     },
     "ak": {
-     "hours": "8a–6p",
+     "hours": "8a–8p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -1095,7 +1066,7 @@
      "event": null
     },
     "ak": {
-     "hours": "8a–6p",
+     "hours": "8a–8p",
      "eeh": null,
      "ticketed": null,
      "event": null
@@ -1752,6 +1723,35 @@
     "ep": {
      "hours": "9a–9p",
      "eeh": "9p–11p",
+     "ticketed": null,
+     "event": null
+    },
+    "hs": {
+     "hours": "9a–9p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    },
+    "ak": {
+     "hours": "8a–6p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    }
+   },
+   "festivals": []
+  },
+  "2027-02-23": {
+   "parks": {
+    "mk": {
+     "hours": "9a–9p",
+     "eeh": null,
+     "ticketed": null,
+     "event": null
+    },
+    "ep": {
+     "hours": "9a–9p",
+     "eeh": null,
      "ticketed": null,
      "event": null
     },
